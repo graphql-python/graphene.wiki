@@ -9,7 +9,7 @@ For the next stable version of graphene, we are willing to achieve:
 ### Simpler resolvers
 
 Currently, all the resolvers have to receive three arguments, `self`, `args`, and `info`.
-We want to simplify the versbosity to only `self` and `**args`, so the syntax will be closer to:
+We want to simplify the syntax having only `self` and `**args` by default, something be closer to:
 
 ```python
 class MyObjectType(graphene.ObjectType):
