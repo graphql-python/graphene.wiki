@@ -2,5 +2,5 @@ This is a beginning of an FAQ. Please help grow this resource by adding basic, c
 
 ### Pagination
 - Using Relay
-- - [Cursor-focused pagination](https://github.com/graphql-python/graphene/wiki/Relay-Pagination-example)
+- - [Cursor-focused pagination](Relay-Pagination-example)
 
