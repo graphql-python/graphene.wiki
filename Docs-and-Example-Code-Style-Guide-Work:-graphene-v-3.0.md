@@ -1,7 +1,9 @@
-Tracking page for documentation and example code Style Guide discussion.
+## Tracking page for documentation and example code Style Guide discussion.
 
 
 ### Elements discussed and decided:
+
+Use explicit imports. `from graphene import ...` rather than `import graphene`.
 
 Use class arguments instead of `class Meta`.
 
