@@ -79,7 +79,7 @@ More info here: https://github.com/graphql-python/graphene/pull/1157
 
 ### Backends support removed
 
-GraphQL-core v3 removed support for the backends feature that was available in v2 and so it is no longer possible to replace the GraphQL-core backend for another one. We are looking for alternatives to support the same features that backends did but at the moment there is no ETA on when it might be available.
+GraphQL-core v3 removed support for the backends feature that was available in v2 and so it is no longer possible to replace the GraphQL-core backend for another one. If you have a specific requirement that requires using a backend please raise an issue on GitHub.
 
 ### Enum inputs
 
