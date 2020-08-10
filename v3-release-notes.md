@@ -208,6 +208,11 @@ schema = Schema(query=Query)
 assert isinstance(schema.graphql_schema, GraphQLSchema)
 ```
 
+### Misc. Changes
+
+- Relay's `ConnectionField` `get_resolver` function renamed to `wrap_resolve`
+
+
 ---
 
 A huge thanks to everyone involved in bringing this release together!
