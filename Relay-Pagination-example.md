@@ -15,12 +15,12 @@ In a nutshell, `pagination` is implemented via graphene relay's `Connection` and
 
 In addition to a `cursor` element within `edges` that will show you the cursor id for each element, like so:
 ```graphql
-    edges {
-      cursor
-      node {
-         <whatever>
-      }
-    }
+edges {
+  cursor
+  node {
+    <whatever>
+  }
+}
 ```
 
 The basic implementation below provides the elements for cursor-based pagination that you'll need to do your thing in your code. Hope this helps.
