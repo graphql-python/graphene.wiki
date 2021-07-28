@@ -103,7 +103,6 @@ More info here: https://github.com/graphql-python/graphene/pull/1157
 
 * Add a new Base64 scalar type (https://github.com/graphql-python/graphene/pull/1221)
 * Better error messages when relay `global_id` fails to parse (https://github.com/graphql-python/graphene/pull/1074)
-* Graphene now accepts plain GraphQL types as well as Graphene types (https://github.com/graphql-python/graphene/pull/1224)
 
 ## Backwards incompatible changes in 3.0
 
