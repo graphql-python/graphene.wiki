@@ -207,12 +207,57 @@ schema = Schema(query=Query)
 assert isinstance(schema.graphql_schema, GraphQLSchema)
 ```
 
+### `Field` class no longer needs to set the `type` keyword:
+
+Before:
+
+```python3
+permissions = Field(
+        type=SubmittedContentReadPermissions,
+        description="Query the permissions...",
+    )
+```
+After:
+
+```python3
+permissions = Field(
+        SubmittedContentReadPermissions,
+        description="Query the permissions...",
+    )
+```
+
+### Scalars no longer support tuples for the description in favor of `string` type values:
+
+Before:
+
+```python3
+search=String(
+            description=(
+                "Fuzzy filter of Time...",
+                "Worker FullName...",
+            ),
+            required=False,
+        )
+```
+
+After:
+
+```python3
+search=String(
+            description="Fuzzy filter of Time...",
+            required=False,
+        )
+```
+
 ### Other breaking changes
 
 - Relay's `ConnectionField` and `Field` `get_resolver` function renamed to `wrap_resolve`
 - `Node.get_node_from_global_id` now raises an exception when failing to parse global id instead of returning `None` (https://github.com/graphql-python/graphene/pull/1074)
 - Relay's function `from graphene.relay.node import to_global_id` now raises error
 `cannot import name 'to_global_id' from 'graphene.relay.node'` and must be updated to `from graphql_relay import to_global_id`
+
+
+
 
 ---
 
